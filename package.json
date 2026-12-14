@@ -57,7 +57,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
-    "@commitlint/cli": "21.2.4",
+    "@commitlint/cli": "21.3.0",
     "@faker-js/faker": "10.6.0",
     "@jest/globals": "30.5.2",
     "@marklai/shared-config-biome": "1.0.2",
